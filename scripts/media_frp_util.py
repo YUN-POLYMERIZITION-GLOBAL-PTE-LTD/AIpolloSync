@@ -88,7 +88,7 @@ def download_frp():
         print(f"[FRP] ERROR: No checksums configured for platform: {plat}")
         return False
 
-	frpc_binary_name = get_frpc_binary_name()
+    frpc_binary_name = get_frpc_binary_name()
     frpc_path = os.path.join(PROJECT_ROOT, frpc_binary_name)
 
     if os.path.exists(frpc_path):
