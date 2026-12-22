@@ -309,7 +309,7 @@ def handle_disconnect():
                 for t in pc.getTransceivers():
                     try:
                         if t.mid is not None:
-                            t.stop()
+                            await t.stop()
                     except Exception:
                         pass
                 
